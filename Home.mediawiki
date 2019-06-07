@@ -1,0 +1,3 @@
+Welcome to the syllabus wiki!
+
+[[HTML Learning Objectives Discussion |HTMLLearningObjectivesDiscussion]]
