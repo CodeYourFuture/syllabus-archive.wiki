@@ -37,6 +37,7 @@ These are a *very* rough start.
 ### Linking Resources
 
 - [ ] Can: recognise a `link` element linking a css file, and can explain its purpose.
+- [ ] Can: add a `link` element to an HTML file to link to a provided CSS or JS file.  [Example](https://github.com/CodeYourFuture/html-css-git-exercises/tree/master/week-1/4-links-scripts)
 
 ## CSS Selectors
 
