@@ -76,8 +76,8 @@ These are a *very* rough start.
 - [ ] Can answer: In what ways can you position individual items using flexbox?
 - [ ] Can answer: When would you **not** want to use flexbox?
 
+# Week 3
 
-Week 3
 * What are forms?
 * The HTML Form
   * Fields
