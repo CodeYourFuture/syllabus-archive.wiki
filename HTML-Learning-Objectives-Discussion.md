@@ -117,6 +117,6 @@ During this module when it is presented first, students learn about HTML, CSS, a
 
 * syllabus summaries (glasgow, london, master branches)
 * https://codeyourfuture.github.io/syllabus-master/html-css/mentor-guide.html
-* 
+* @NateWr's (old) weekly progress guides for Scotland's HTML/CSS module
 
-to incorporate: exercises from syllabus
+# TODO incorporate the exercises from syllabus
