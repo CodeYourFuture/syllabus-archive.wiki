@@ -110,7 +110,7 @@ Note:
 # Unsorted practical skills
 
 - [ ] Can: manually locate the source of a specific piece of text from a page's rendered view in the source HTML, for a simple case.
-- [ ] Can: use the browser's inspector to automatically locate a rendered element in the source.
+- [ ] Can: use the browser's inspector to automatically locate the corresponding source for a given element of the rendered view.
 - [ ] Can: discover the current box model attributes of an element, using the inspector.
 - [ ] ...
 
