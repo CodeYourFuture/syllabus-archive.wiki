@@ -107,6 +107,12 @@ Note:
 
 - [ ] Can answer: What are some ways to make an HTML form more accessible to someone who needs to use a screen reader?
 
+# Unsorted practical skills
+
+- [ ] Can: manually locate the source of a specific piece of text from a page's rendered view in the source HTML, for a simple case.
+- [ ] Can: use the browser's inspector to automatically locate a rendered element in the source.
+- [ ] Can: discover the current box model attributes of an element, using the inspector.
+- [ ] ...
 
 # On Git
 
