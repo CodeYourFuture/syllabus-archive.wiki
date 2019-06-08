@@ -78,15 +78,31 @@ These are a *very* rough start.
 
 # Week 3
 
-* What are forms?
-* The HTML Form
+Note: 
+## Forms
+
+### What are forms?
+- [ ] Can answer: what are HTML forms used for?
+ 
+### The HTML Form
+
   * Fields
   * Labels
   * Buttons
   * More Field Types
-  * Accessibility
+
+- [ ] Can: identify the type of form input likely in use in a sample form.
+- [ ] Can: select the correct form inputs when building a simple form.
+
   * Fieldsets
   * Form Attributes
+
+- [ ] Can answer: when to use GET or POST in a form's `method` attribute
+
+- [ ] Can answer: what happens when the user clicks on a form's Submit button?
+
+  * Accessibility
+- [ ] Can answer: what are some ways to make an HTML form more accessible to someone with a vision impairment?
 
 ### Git topics studied:
 
