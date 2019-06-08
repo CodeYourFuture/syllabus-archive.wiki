@@ -86,25 +86,29 @@ Note:
  
 ### The HTML Form
 
-  * Fields
-  * Labels
-  * Buttons
-  * More Field Types
+* Fields
+* Labels
+* Buttons
+- [ ] Can answer: what happens when the user clicks on a form's Submit button?
+
+* More Field Types
 
 - [ ] Can: identify the type of form input likely in use in a sample form.
 - [ ] Can: select the correct form inputs when building a simple form.
 
-  * Fieldsets
-  * Form Attributes
+* Fieldsets
+* Form field Attributes
 
-- [ ] Can answer: when to use GET or POST in a form's `method` attribute
+- [ ] Can answer: What's the purpose of a form field's `required` attribute?  Its `readonly`, `value`, or `checked` attributes?
 
-- [ ] Can answer: what happens when the user clicks on a form's Submit button?
+- [ ] Can answer: When should you use GET or POST as a form's `method` attribute?
 
-  * Accessibility
-- [ ] Can answer: what are some ways to make an HTML form more accessible to someone with a vision impairment?
+### Accessibility
 
-### Git topics studied:
+- [ ] Can answer: What are some ways to make an HTML form more accessible to someone who needs to use a screen reader?
+
+
+# On Git
 
 During this module when it is presented first, students learn about HTML, CSS, and **Git**!
 
