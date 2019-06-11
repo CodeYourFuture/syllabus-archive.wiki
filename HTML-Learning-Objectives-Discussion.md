@@ -75,7 +75,6 @@ These are a *very* rough start.
 - [ ] Can answer: When would you use flexbox?
 - [ ] Can answer: What are the different ways to arrange elements using flexbox?
 - [ ] Can answer: In what ways can you position individual items using flexbox?
-- [ ] Can answer: When would you **not** want to use flexbox?
 
 # Week 3
 
@@ -100,7 +99,7 @@ Note:
 * Fieldsets
 * Form field Attributes
 
-- [ ] Can answer: What's the purpose of a form field's `required` attribute?  Its `readonly`, `value`, or `checked` attributes?
+- [ ] Can answer: What's the purpose of a form field's `required` attribute?  What about its `readonly`, `value`, or `checked` attributes?
 
 - [ ] Can answer: When should you use GET or POST as a form's `method` attribute?
 
