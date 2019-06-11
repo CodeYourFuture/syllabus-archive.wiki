@@ -6,9 +6,7 @@ Here are the HTML/CSS *topics* studied.
 
 I've started to add some suggested learning objectives under each of these topics.  
 
-These are a *very* rough start.
-* The *questions* come primarily from @NateWr's progress-tracker documents. 
-* We are really missing statements about what we want the students to be able to *do*, in practice.
+* The questions come primarily from @NateWr's progress-tracker documents. 
 * The learning objectives under a given topic may well be achieved over the multiple weeks of the module, rather than in the first week the topic is introduced.
 
 
