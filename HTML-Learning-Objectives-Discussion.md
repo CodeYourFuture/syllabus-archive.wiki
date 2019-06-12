@@ -144,3 +144,4 @@ During this module when it is presented first, students learn about HTML, CSS, a
 * @NateWr's (old) weekly progress guides for Scotland's HTML/CSS module
 
 # TODO incorporate the exercises from syllabus
+# TODO incorporate what's being assessed in https://gist.github.com/NateWr/3d8b0cc5eb19712912d9f31dfb1d7896
