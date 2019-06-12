@@ -2,13 +2,12 @@
 
 CYF do not currently have learning objectives for the HTML/CSS module (any city's version).
 
-Here are the HTML/CSS *topics* studied.
+Here are the HTML/CSS _topics_ studied.
 
-I've started to add some suggested learning objectives under each of these topics.  
+I've started to add some suggested learning objectives under each of these topics.
 
-* The questions come primarily from @NateWr's progress-tracker documents. 
-* The learning objectives under a given topic may well be achieved over the multiple weeks of the module, rather than in the first week the topic is introduced.
-
+- The questions come primarily from @NateWr's progress-tracker documents.
+- The learning objectives under a given topic may well be achieved over the multiple weeks of the module, rather than in the first week the topic is introduced.
 
 # Week 1
 
@@ -21,8 +20,11 @@ I've started to add some suggested learning objectives under each of these topic
 ### Forming a hierarchy by nesting tags
 
 - [ ] Can answer: What are "parent" and "child" elements?
+- [ ] Can: identify parent and children elements.
+- [ ] Can: identify first child of an element.
 - [ ] Can: write a simple html fragment, correctly observing syntax when nesting one tag within another.
-  - e.g. "Create an article which contains a h2 header and two p (paragraph) tags." \[detail the text that the tags should include\]
+  - e.g. "Create an article which contains a h2 header and two p (paragraph) elements." \[detail the text that the tags should include\]
+- [ ] Can: recognise when elements are incorrectly nested, in a short HTML extract.
 
 ## Semantic HTML tags
 
@@ -35,7 +37,7 @@ I've started to add some suggested learning objectives under each of these topic
 ### Linking Resources
 
 - [ ] Can: recognise a `link` element linking a css file, and can explain its purpose.
-- [ ] Can: add a `link` element to an HTML file to link to a provided CSS or JS file.  [Example](https://github.com/CodeYourFuture/html-css-git-exercises/tree/master/week-1/4-links-scripts)
+- [ ] Can: add a `link` element to an HTML file to link to a provided CSS or JS file. [Example](https://github.com/CodeYourFuture/html-css-git-exercises/tree/master/week-1/4-links-scripts)
 
 ## CSS Selectors
 
@@ -76,30 +78,33 @@ I've started to add some suggested learning objectives under each of these topic
 
 # Week 3
 
-Note: 
+Note:
+
 ## Forms
 
 ### What are forms?
+
 - [ ] Can answer: what are HTML forms used for?
- 
+
 ### The HTML Form
 
-* Fields
-* Labels
-* Buttons
-- [ ] Can answer: what happens when the user clicks on a form's Submit button?
+- Fields
+- Labels
+- Buttons
 
-* More Field Types
+* [ ] Can answer: what happens when the user clicks on a form's Submit button?
 
-- [ ] Can: identify the type of form input likely in use in a sample form.
-- [ ] Can: select the correct form inputs when building a simple form.
+- More Field Types
 
-* Fieldsets
-* Form field Attributes
+* [ ] Can: identify the type of form input likely in use in a sample form.
+* [ ] Can: select the correct form inputs when building a simple form.
 
-- [ ] Can answer: What's the purpose of a form field's `required` attribute?  What about its `readonly`, `value`, or `checked` attributes?
+- Fieldsets
+- Form field Attributes
 
-- [ ] Can answer: When should you use GET or POST as a form's `method` attribute?
+* [ ] Can answer: What's the purpose of a form field's `required` attribute? What about its `readonly`, `value`, or `checked` attributes?
+
+* [ ] Can answer: When should you use GET or POST as a form's `method` attribute?
 
 ### Accessibility
 
@@ -135,13 +140,12 @@ During this module when it is presented first, students learn about HTML, CSS, a
 
 ## Git Merge Conflicts
 
-
-
 # Sources
 
-* syllabus summaries (glasgow, london, master branches)
-* https://codeyourfuture.github.io/syllabus-master/html-css/mentor-guide.html
-* @NateWr's (old) weekly progress guides for Scotland's HTML/CSS module
+- syllabus summaries (glasgow, london, master branches)
+- https://codeyourfuture.github.io/syllabus-master/html-css/mentor-guide.html
+- @NateWr's (old) weekly progress guides for Scotland's HTML/CSS module
 
 # TODO incorporate the exercises from syllabus
+
 # TODO incorporate what's being assessed in https://gist.github.com/NateWr/3d8b0cc5eb19712912d9f31dfb1d7896
