@@ -59,6 +59,7 @@ I've started to add some suggested learning objectives under each of these topic
 # Week 2
 
 ## Responsive web design
+- [ ] Can: identify a diverse set of devices for the web (phone, tablet, laptop, desktop, tv, game console, etc.)
 
 - [ ] Can answer: What is it?
 - [ ] Can answer: what are some ways we might want to have a layout change as we reduce or increase screen size?
