@@ -1,5 +1,11 @@
 ## Learning objectives for HTML/CSS/Git module
 
+# Warning !Not master copy!
+These are now moved to a PR for the syllabus: https://github.com/CodeYourFuture/syllabus/pull/300
+
+They'll be removed from this wiki when we merge that PR.
+
+## 
 CYF do not currently have learning objectives for the HTML/CSS module (any city's version).
 
 Here are the HTML/CSS _topics_ studied.
